@@ -1,0 +1,5 @@
+{
+  "name": "bob-restart-worker-seat",
+  "title": "Restart worker seat (diagnose first)",
+  "description": "Diagnose and restart a hung or misbehaving watch/talk seat. Distinguish slow first-token from hung, out-of-tokens from hung, and mis-bound slot 2 from a real seat-1 hang. Use when the user says restart the seat, hung seat, slow seat, out of tokens seat, slot 2 same nick, fresh session restart, or /bob-restart-worker-seat. Named Grok Bot Temporal hangs are unstick-grok-bot. Ear/tray recycle is bob-fleet-tray / killproc for talk seats. Never touch Ergo or Jeeves."
+}

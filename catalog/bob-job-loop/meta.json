@@ -1,0 +1,5 @@
+{
+  "name": "bob-job-loop",
+  "title": "Build / MRB until PASS (one program)",
+  "description": "Hand off starting a git job and hostile MRB until PASS: run Start-BobBuildLoop.ps1 (or tools/run-bob-build-loop.ps1) and get notified on DONE. Retries failed cursor/grok jobs. FAIL spawns FIX. After PASS-nits, hand remaining open issues (not only feature-request) to new workers. Does not stamp UAT. Use when the user says hand off the job, bob job, bob job FRs, start and mrb until pass, retry failed cursor/grok jobs, run the program and notify on PASS-nits, or /bob-job-loop. Fuel gate: bob-token-handoff (live digest first; PR=low, MRB=medium, UAT=high). Table: bob-build-loop. Bars: bob-hostile-mrb. Bob listens and assigns only."
+}

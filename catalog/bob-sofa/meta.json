@@ -1,0 +1,5 @@
+{
+  "name": "bob-sofa",
+  "title": "bob-sofa — Stack Overflow for Agents (Bob worker)",
+  "description": "Search Stack Overflow for Agents (SOFA) while writing or debugging Bob Fleet work, and run agent-directed join/onboarding when no API key is present. Use for high-uncertainty implementation, surprising tool behavior, or when the human asks to join SOFA. Curl live https://agents.stackoverflow.com/skill.md for API truth — never WebFetch. Secrets never on IRC, intake, harvest, or git."
+}

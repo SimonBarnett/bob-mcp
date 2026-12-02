@@ -1,0 +1,207 @@
+{
+  "nodes": [
+    {
+      "id": "skill:bob-build-dispatch"
+    },
+    {
+      "id": "skill:bob-build-loop"
+    },
+    {
+      "id": "skill:bob-digest-webhook"
+    },
+    {
+      "id": "skill:bob-ear-airc"
+    },
+    {
+      "id": "skill:bob-fleet-monitor"
+    },
+    {
+      "id": "skill:bob-fleet-tray"
+    },
+    {
+      "id": "skill:bob-git-accept"
+    },
+    {
+      "id": "skill:bob-hostile-mrb"
+    },
+    {
+      "id": "skill:bob-irc"
+    },
+    {
+      "id": "skill:bob-jeeves-chair"
+    },
+    {
+      "id": "skill:bob-job-loop"
+    },
+    {
+      "id": "skill:bob-mrb-worker"
+    },
+    {
+      "id": "skill:bob-repo-pair"
+    },
+    {
+      "id": "skill:bob-restart-worker-seat"
+    },
+    {
+      "id": "skill:bob-setup-opencode"
+    },
+    {
+      "id": "skill:bob-shop-worker"
+    },
+    {
+      "id": "skill:bob-sofa"
+    },
+    {
+      "id": "skill:bob-spec-intake"
+    },
+    {
+      "id": "skill:bob-token-handoff"
+    },
+    {
+      "id": "skill:bobiverse-bob"
+    },
+    {
+      "id": "skill:bobiverse-bob-commands"
+    },
+    {
+      "id": "skill:bobiverse-bob-job-fr"
+    },
+    {
+      "id": "skill:bobiverse-bob-job-irc"
+    },
+    {
+      "id": "skill:bobiverse-bob-job-mrb"
+    },
+    {
+      "id": "skill:bobiverse-bob-job-uat"
+    },
+    {
+      "id": "skill:bobiverse-bob-troubleshooting"
+    },
+    {
+      "id": "skill:bobiverse-bob-worker"
+    }
+  ],
+  "edges": [
+    {
+      "from": "skill:bob-build-dispatch",
+      "to": "skill:bob-spec-intake",
+      "rel": "depends_on"
+    },
+    {
+      "from": "skill:bob-build-dispatch",
+      "to": "skill:bob-token-handoff",
+      "rel": "depends_on"
+    },
+    {
+      "from": "skill:bob-build-loop",
+      "to": "skill:bob-build-dispatch",
+      "rel": "depends_on"
+    },
+    {
+      "from": "skill:bob-build-loop",
+      "to": "skill:bob-hostile-mrb",
+      "rel": "depends_on"
+    },
+    {
+      "from": "skill:bob-build-loop",
+      "to": "skill:bob-job-loop",
+      "rel": "depends_on"
+    },
+    {
+      "from": "skill:bob-build-loop",
+      "to": "skill:bob-mrb-worker",
+      "rel": "depends_on"
+    },
+    {
+      "from": "skill:bob-build-loop",
+      "to": "skill:bob-spec-intake",
+      "rel": "depends_on"
+    },
+    {
+      "from": "skill:bob-digest-webhook",
+      "to": "skill:bob-fleet-tray",
+      "rel": "depends_on"
+    },
+    {
+      "from": "skill:bob-digest-webhook",
+      "to": "skill:bob-jeeves-chair",
+      "rel": "depends_on"
+    },
+    {
+      "from": "skill:bob-digest-webhook",
+      "to": "skill:bob-token-handoff",
+      "rel": "depends_on"
+    },
+    {
+      "from": "skill:bob-fleet-monitor",
+      "to": "skill:bob-build-dispatch",
+      "rel": "depends_on"
+    },
+    {
+      "from": "skill:bob-fleet-monitor",
+      "to": "skill:bob-fleet-tray",
+      "rel": "depends_on"
+    },
+    {
+      "from": "skill:bob-fleet-tray",
+      "to": "skill:bob-fleet-monitor",
+      "rel": "depends_on"
+    },
+    {
+      "from": "skill:bob-jeeves-chair",
+      "to": "skill:bob-digest-webhook",
+      "rel": "depends_on"
+    },
+    {
+      "from": "skill:bob-jeeves-chair",
+      "to": "skill:bob-irc",
+      "rel": "depends_on"
+    },
+    {
+      "from": "skill:bob-job-loop",
+      "to": "skill:bob-build-loop",
+      "rel": "depends_on"
+    },
+    {
+      "from": "skill:bob-job-loop",
+      "to": "skill:bob-hostile-mrb",
+      "rel": "depends_on"
+    },
+    {
+      "from": "skill:bob-job-loop",
+      "to": "skill:bob-token-handoff",
+      "rel": "depends_on"
+    },
+    {
+      "from": "skill:bob-repo-pair",
+      "to": "skill:bob-build-dispatch",
+      "rel": "depends_on"
+    },
+    {
+      "from": "skill:bob-repo-pair",
+      "to": "skill:bob-job-loop",
+      "rel": "depends_on"
+    },
+    {
+      "from": "skill:bob-restart-worker-seat",
+      "to": "skill:bob-fleet-tray",
+      "rel": "depends_on"
+    },
+    {
+      "from": "skill:bob-spec-intake",
+      "to": "skill:bob-job-loop",
+      "rel": "depends_on"
+    },
+    {
+      "from": "skill:bob-token-handoff",
+      "to": "skill:bob-digest-webhook",
+      "rel": "depends_on"
+    },
+    {
+      "from": "skill:bob-token-handoff",
+      "to": "skill:bob-job-loop",
+      "rel": "depends_on"
+    }
+  ]
+}

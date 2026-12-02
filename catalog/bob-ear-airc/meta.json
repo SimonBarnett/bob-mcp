@@ -1,0 +1,5 @@
+{
+  "name": "bob-ear-airc",
+  "title": "Talk to Airc through the bob ear",
+  "description": "Talk to an Airc console through the local bob ear. Use when the user says Airc, airv, remote shell, {machine}_console, or send a command through the bob ear. Slash command /bob-ear-airc."
+}

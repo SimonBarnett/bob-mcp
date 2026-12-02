@@ -1,0 +1,5 @@
+{
+  "name": "bob-build-dispatch",
+  "title": "Build plan + dispatch",
+  "description": "Write a build-and-test plan under /docs and Start-BobBuild on a legion machine. Use when the user says start the build agent, dispatch build, build0.1, kick the parked spec, pick fuel, or /bob-build-dispatch. Requires docs already parked (see bob-spec-intake). Fuel gate is bob-token-handoff (live digest first). Job polling is grok-build-fleet. Bob listens and assigns only."
+}

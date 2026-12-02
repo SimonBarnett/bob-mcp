@@ -1,0 +1,5 @@
+{
+  "name": "bob-token-handoff",
+  "title": "Token handoff",
+  "description": "Token-efficient fleet dispatch: read the live digest webhook first, then pick fuel and code-agent tier. Use when the user says fuel, which model, cursor-models remaining, handoff, cheap agent, free agent, PR low, MRB medium, UAT high, never Other Models, or /bob-token-handoff. Launch: start-bob-cursor / start-bob-copilot. Loop: bob-job-loop. Digest: bob-digest-webhook. Do not invent usage numbers."
+}

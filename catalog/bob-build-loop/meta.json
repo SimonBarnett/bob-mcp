@@ -1,0 +1,5 @@
+{
+  "name": "bob-build-loop",
+  "title": "Bob build loop (pointer)",
+  "description": "Pointer skill only: use bob-spec-intake, bob-build-dispatch, bob-job-loop, bob-hostile-mrb / cursor-mrb-dev / bob-mrb-worker, and grok-build-fleet for the PR/MRB loop. Do not load this skill expecting a separate orchestration ritual."
+}

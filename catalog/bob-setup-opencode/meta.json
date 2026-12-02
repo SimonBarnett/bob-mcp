@@ -1,0 +1,5 @@
+{
+  "name": "bob-setup-opencode",
+  "title": "Setup Bob OpenCode (Windows seat)",
+  "description": "Install or repair OpenCode on a Bob Fleet Windows seat, put opencode.exe on PATH, configure the opencode-go provider key from the session env/secret store, bring up fuel ids opencode-free and opencode-go, or when Bob must start an OpenCode worker seat without Simon pasting secrets. Use when winget install fails, opencode is not recognized, auth is missing, or /setup-bob-opencode."
+}

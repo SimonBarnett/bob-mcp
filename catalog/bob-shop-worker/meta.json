@@ -1,0 +1,5 @@
+{
+  "name": "bob-shop-worker",
+  "title": "Shop worker attach",
+  "description": "Attach a Grok/Cursor MRB or git-task worker to the machine shop IRC channel. Use when starting Start-BobBuild, hostile MRB, cursor MRB, or any fleet job that should show \"This is what I'm working on\" on #flamingo / #ionos / etc."
+}

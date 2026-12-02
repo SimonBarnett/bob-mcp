@@ -1,0 +1,5 @@
+{
+  "name": "bob-git-accept",
+  "title": "Shop !bored → Jeeves assigns → ACK → DONE → !bored → …",
+  "description": "Shop backup when Bob is out of Sand: the seat monitor (never the model) says !bored, Jeeves assigns the next unaccepted GIT job (one line), worker ACK then Start-BobBuild and reports agent+model on the digest webhook. Use when the user says !bored, !BORED, git accept, shop idle worker, or /bob-git-accept. Queue is the digest report / gh-Jeeves. Do not merge until ACK matches. bob-* must not auto-claim."
+}

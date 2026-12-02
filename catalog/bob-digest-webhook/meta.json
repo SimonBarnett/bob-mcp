@@ -1,0 +1,5 @@
+{
+  "name": "bob-digest-webhook",
+  "title": "Digest webhook",
+  "description": "Fleet digest at https://irc.ntsa.uk/bob/v1/report: shape, who POSTs pcent, who consumes cursor_pools, and the accuracy checklist. Use when the user says digest webhook, reportUrl, pcent, cursor_pools, TipForm n/a, MarchHare Cursor, fingerprint, _digest-webhook-posted.json, or /bob-digest-webhook. Paint rules: bob-fleet-tray. Local meters: box-usage. Chair: bob-jeeves-chair. Fuel pick: bob-token-handoff. Do not invent usage numbers."
+}

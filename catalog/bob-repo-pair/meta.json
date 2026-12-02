@@ -1,0 +1,5 @@
+{
+  "name": "bob-repo-pair",
+  "title": "Bob repo pair (two persistent workers)",
+  "description": "bob-{machine} grok chair keeps two persistent shop workers (dev + MRB) per assigned repo. Use when Simon assigns a FR/spec repo to Bob, spawn the pair, idle-stop, working_on webhook, digest report, or issue #175 two-worker path. Complements bob-build-dispatch and bob-job-loop (v1 one-shot loop stays until pair is live). Never Other Models."
+}

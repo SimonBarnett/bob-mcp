@@ -1,0 +1,5 @@
+{
+  "name": "bob-fleet-monitor",
+  "title": "Fleet monitor (this session)",
+  "description": "This grok.exe session is the IONOS stall monitor only. Watch Watch-BobAgents / the tray; heal the pull worker; do not dispatch or kill Bob's product jobs. Use when the user says you are the monitor, let Bob run them, stall monitor, ACTION_REQUIRED, watcher_down, inbox_stale, running_orphan, or /bob-fleet-monitor. Tray UI is bob-fleet-tray. Named-bot hangs are unstick-grok-bot. Job queue dispatch is grok-build-fleet / bob-build-dispatch."
+}
