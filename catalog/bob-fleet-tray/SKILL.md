@@ -304,7 +304,7 @@ auto pool from local Spending** (`Get-BobTrayCursorFuelRemaining` →
 
 Top-level **Plan** menu (sibling of **Agents**, not nested under it) -> **Grok** | **Cursor**:
 
-1. Sync https://github.com/SimonBarnett/skills-visionary via
+1. Sync https://github.com/SimonBarnett/plan-mcp via
    `tools/Install-VisionarySkills.ps1` (clone/pull sister repo; copy
    `.grok/skills/*/SKILL.md` into `~/.grok/skills`). Visionary pack only —
    do not pull agentic_build skills into the Plan seat.
