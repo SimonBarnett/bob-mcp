@@ -43,7 +43,7 @@ description: >
 ## Feature request (extends existing repo)
 
 0. **Visionary first.** Skill `visionary` (home:
-   `SimonBarnett/skills-visionary`). High-reasoning / plan-mode. Confirm
+   `SimonBarnett/plan-mcp`). High-reasoning / plan-mode. Confirm
    target repo; do **not** `gh repo create`. Fill success metrics LOCKED
    or UNKNOWN in the FR markdown (see visionary); add `docs/mocks/*.html`
    when the FR has a UI. Run `python tools/validate-vision-pack.py
