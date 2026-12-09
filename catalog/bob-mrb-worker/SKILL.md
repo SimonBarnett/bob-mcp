@@ -28,7 +28,7 @@ Fuel / launch: `cursor-mrb-dev` / `start-bob-cursor`. Dispatcher: `bob-job-loop`
 
 1. Use `gh pr checkout` in a temporary worktree; read the PR intent + changed files
 2. **Find the vision (FR #351).** Read, in order: `VISION.md` / visionary brief
-   (`*_BRIEF.md`, skills-visionary output), README purpose/goals, CAST IRON rules
+   (`*_BRIEF.md`, plan-mcp output), README purpose/goals, CAST IRON rules
    (including Three Laws via `harvest-agent-skills`), and the source FR intent.
    Quote 1â€“2 vision lines in the MRB board that the PR is judged against.
 3. BEFORE testing: add any NEW tests appropriate to the PR
@@ -145,4 +145,4 @@ leave MRB process only in chat memory.
 | Pointer map | `bob-build-loop` |
 | Honesty box / Three Laws harvest | `harvest-agent-skills` |
 | Separate docs PR | FR #348 |
-| Vision source | `VISION.md`, skills-visionary, `*_BRIEF.md` |
+| Vision source | `VISION.md`, plan-mcp, `*_BRIEF.md` |
