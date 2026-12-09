@@ -23,8 +23,8 @@ description: >
    Refuse park/dispatch until shape and success metrics are LOCKED or
    UNKNOWN, **and** `python tools/validate-vision-pack.py docs/vision.md
    --mocks-dir docs/mocks` exits 0 (product `tools/` else sister clone
-   `C:\ai\skills-visionary`, `D:\ai\skills-visionary`,
-   `C:\src\skills-visionary`). Non-zero = refuse.
+   `C:\ai\plan-mcp`, `D:\ai\plan-mcp`,
+   `C:\src\plan-mcp`). Non-zero = refuse.
 1. Choose a clear public repo name under `SimonBarnett` (kebab-case).
 2. Create the repo with **New GitHub repo** below if it does not exist.
 3. Commit under `/docs`:
