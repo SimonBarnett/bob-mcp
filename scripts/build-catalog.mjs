@@ -4,6 +4,7 @@ import path from 'node:path';
 const root = process.cwd();
 const catalog = path.join(root, 'catalog');
 const sources = [
+  path.join(root, 'skills'),
   'C:/Users/Administrator/.grok/skills',
   'C:/Users/Administrator/AppData/Local/Temp/bobiverse-weights/bob/.grok/skills',
   'C:/Users/Administrator/AppData/Local/Temp/bobiverse-weights/bob/agents/worker/.grok/skills',
