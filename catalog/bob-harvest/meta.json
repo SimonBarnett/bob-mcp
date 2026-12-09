@@ -1,0 +1,5 @@
+{
+  "name": "bob-harvest",
+  "title": "bob-harvest",
+  "description": "CAST IRON: /harvest files issues, feature requests, skills, and tools through Bob intake for SimonBarnett/bob-mcp. When other agent MCPs are loaded, /harvest also runs each of their harvest skills. Use for harvest, honesty box, or /bob-harvest. Does not dispatch product builds."
+}
